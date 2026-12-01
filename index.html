@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-key="page_title">旅行メモ - 旅の予定も思い出も、地図にまとめるアプリ</title>
+    <meta
+      name="description"
+      data-i18n-key="meta_description"
+      content="旅行メモは、地図にピンを置いて旅の予定を立て、持ち物・費用・写真・思い出までひとつにまとめられる iPhone アプリです。旅の途中は次の予定がすぐわかり、旅のあとは思い出とスタンプが残ります。ログインは不要で、記録は端末の中に残ります。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="images/app-icon.png" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav-container">
+        <a class="nav-logo" href="#">
+          <img src="images/app-icon.png" alt="" class="nav-logo-mark" />
+          <h1 data-i18n-key="app_name">旅行メモ</h1>
+        </a>
+        <ul class="nav-menu">
+          <li><a href="#journey" data-i18n-key="nav_journey">使いかた</a></li>
+          <li><a href="#features" data-i18n-key="nav_features">機能</a></li>
+          <li><a href="#download" data-i18n-key="nav_download">ダウンロード</a></li>
+          <li><a href="#privacy" data-i18n-key="nav_privacy">プライバシー</a></li>
+          <li><a href="#contact" data-i18n-key="nav_contact">お問い合わせ</a></li>
+        </ul>
+        <div class="language-switcher">
+          <button class="lang-btn active" data-lang="ja">日本語</button>
+          <span class="lang-separator">|</span>
+          <button class="lang-btn" data-lang="en">English</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <p class="hero-kicker" data-i18n-key="hero_kicker">かわいい旅のしおり</p>
+          <h2 class="hero-title">
+            <span data-i18n-key="hero_title_line1">旅の予定も、思い出も、</span>
+            <span class="hero-title-accent" data-i18n-key="hero_title_line2">地図にまとめて。</span>
+          </h2>
+          <p class="hero-description" data-i18n-key="hero_description">
+            行きたい場所を地図にならべて、旅の予定をつくります。持ち物・費用・写真もいっしょに。旅の途中は次の予定がすぐわかり、旅がおわれば思い出とスタンプが残ります。かめがときどき、いっしょに喜んでくれます。
+          </p>
+          <div class="hero-buttons">
+            <a href="#download" class="btn btn-primary" data-i18n-key="hero_cta_download">ダウンロード</a>
+            <a href="#journey" class="btn btn-outline" data-i18n-key="hero_cta_journey">使いかたを見る</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="app-icon-placeholder">
+            <img src="images/app-icon.png" alt="" class="app-icon-image" />
+          </div>
+          <img src="images/kame/yay.png" alt="" class="hero-kame" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey (旅の前・途中・あと) -->
+    <section class="journey" id="journey">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="journey_title">旅のはじめから、おわりまで</h2>
+        <p class="section-lead" data-i18n-key="journey_lead">
+          旅をひとつつくれば、予定を立てるところから、帰ってきてふりかえるところまで、同じ旅の中で続いていきます。
+        </p>
+        <div class="journey-grid">
+          <div class="journey-card">
+            <img src="images/kame/map.png" alt="" class="journey-kame" loading="lazy" />
+            <p class="journey-step" data-i18n-key="journey_before_step">旅の前</p>
+            <h3 data-i18n-key="journey_before_title">地図で予定を立てる</h3>
+            <p data-i18n-key="journey_before_text">
+              行き先と日にちを決めたら、場所を検索するか、地図を長押しして予定に足します。日ごとに色の違うピンとルートで、1日の流れがひと目でわかります。
+            </p>
+          </div>
+          <div class="journey-card">
+            <img src="images/kame/yay.png" alt="" class="journey-kame" loading="lazy" />
+            <p class="journey-step" data-i18n-key="journey_during_step">旅の途中</p>
+            <h3 data-i18n-key="journey_during_title">次の予定がすぐわかる</h3>
+            <p data-i18n-key="journey_during_text">
+              出発の日は改札を通っていってきます。地図の下にいつも「次」の予定が出て、着いたら「到着！」。遅れたら残りの予定をまとめて30分ずらせます。
+            </p>
+          </div>
+          <div class="journey-card">
+            <img src="images/kame/tea.png" alt="" class="journey-kame" loading="lazy" />
+            <p class="journey-step" data-i18n-key="journey_after_step">旅のあと</p>
+            <h3 data-i18n-key="journey_after_title">思い出として残る</h3>
+            <p data-i18n-key="journey_after_text">
+              おえた旅は「思い出」に。まわった場所と写真をふりかえり、旅の1枚をつくって保存できます。行った県とスタンプも増えていきます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="features_title">主な機能</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🗺️</div></div>
+            <h3 data-i18n-key="feature_map_title">地図に予定をならべる</h3>
+            <p data-i18n-key="feature_map_text">
+              予定は日にち・時間・種類・メモ・URL といっしょに地図に置かれます。地図とリストを切り替えて見られます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🎒</div></div>
+            <h3 data-i18n-key="feature_packing_title">持ち物と費用</h3>
+            <p data-i18n-key="feature_packing_text">
+              持ち物のリストは候補から選んで足せて、出発前には忘れ物チェック。使ったお金も旅ごとに記録できます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🚃</div></div>
+            <h3 data-i18n-key="feature_transit_title">乗換をすぐ調べる</h3>
+            <p data-i18n-key="feature_transit_text">
+              予定から次の予定までの行き方を、Google マップ・Apple マップ・Yahoo!乗換案内で開けます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">📷</div></div>
+            <h3 data-i18n-key="feature_photo_title">写真とひとこと</h3>
+            <p data-i18n-key="feature_photo_text">
+              行った場所ごとに写真とひとことを残せます。予定になかった寄り道も、あとから足せます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🖼️</div></div>
+            <h3 data-i18n-key="feature_card_title">旅の1枚</h3>
+            <p data-i18n-key="feature_card_text">
+              旅のあとは、地図と写真をまとめた1枚の画像をつくれます。写真に保存したり、そのまま送ったりできます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🏅</div></div>
+            <h3 data-i18n-key="feature_stamp_title">スタンプ帳と行った県</h3>
+            <p data-i18n-key="feature_stamp_text">
+              はじめての旅、早起き、寄り道じょうず……旅をするほどスタンプが集まります。行った県も地図のマスで残ります。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🔔</div></div>
+            <h3 data-i18n-key="feature_notify_title">出発と予定のお知らせ</h3>
+            <p data-i18n-key="feature_notify_text">
+              出発の数日前と当日の朝、それに予定の少し前にお知らせします。いつ知らせるかは設定で選べます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">💌</div></div>
+            <h3 data-i18n-key="feature_share_title">旅の予定を共有</h3>
+            <p data-i18n-key="feature_share_text">
+              いっしょに行く人にリンクで予定を送れます。受け取った人は、自分の旅としてそのまま追加できます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">📱</div></div>
+            <h3 data-i18n-key="feature_widget_title">ホーム画面のウィジェット</h3>
+            <p data-i18n-key="feature_widget_text">
+              次の旅まであと何日か、旅の途中なら次の予定を、ホーム画面に出しておけます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">☁️</div></div>
+            <h3 data-i18n-key="feature_icloud_title">iCloud に預けられる</h3>
+            <p data-i18n-key="feature_icloud_text">
+              旅とスタンプを iCloud に預けておけば、機種を変えても続きから使えます。使うかどうかは選べます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🔒</div></div>
+            <h3 data-i18n-key="feature_privacy_title">ログインはいりません</h3>
+            <p data-i18n-key="feature_privacy_text">
+              アカウントも登録もありません。旅の記録と写真は、あなたの端末の中に保存されます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><div class="icon-placeholder">🌏</div></div>
+            <h3 data-i18n-key="feature_language_title">日本語と英語</h3>
+            <p data-i18n-key="feature_language_text">
+              アプリは日本語と英語に対応しています。iPhone の言語の設定に合わせて切り替わります。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="download" id="download">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="download_title">ダウンロード</h2>
+        <div class="download-content">
+          <div class="download-info">
+            <h3 data-i18n-key="download_heading">App Store で今すぐダウンロード</h3>
+            <p data-i18n-key="download_subheading">iOS 26.0 以降の iPhone に対応しています。</p>
+            <a href="#" class="app-store-placeholder" data-i18n-key="download_button">App Store でダウンロード</a>
+          </div>
+          <div class="download-requirements">
+            <h4 data-i18n-key="download_requirements_title">システム要件</h4>
+            <ul>
+              <li data-i18n-key="download_requirements_ios">iOS 26.0 以降</li>
+              <li data-i18n-key="download_requirements_devices">iPhone／縦向き</li>
+              <li data-i18n-key="download_requirements_language">日本語・英語</li>
+              <li data-i18n-key="download_requirements_price">無料ダウンロード</li>
+              <li data-i18n-key="download_requirements_iap">App内課金なし</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="privacy" id="privacy">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="privacy_title">プライバシーポリシー</h2>
+        <div class="privacy-content">
+          <h3 data-i18n-key="privacy_handling_heading">個人情報の取り扱いについて</h3>
+          <p data-i18n-key="privacy_handling_text">
+            旅行メモ（以下「本アプリ」）は、利用者のプライバシーを尊重し、個人情報の保護に努めます。本アプリはアカウント登録を必要とせず、開発者のサーバーを持ちません。
+          </p>
+
+          <h4 data-i18n-key="privacy_collect_heading">収集する情報</h4>
+          <p data-i18n-key="privacy_collect_text">
+            本アプリが扱うのは、利用者が入力した旅の記録（行き先・日にち・予定の場所と位置・時間・メモ・URL・持ち物・費用・いっしょに行く人・ふりかえり）、予定に付けた写真、手に入れたスタンプ、および各種設定だけで、これらはすべて端末の中に留まります。開発者がこれらを受け取ることはありません。開発者による利用状況の解析（アナリティクス）も行いません。ただし、下記のとおり広告の配信のために Google AdMob が情報を取得することがあります。
+          </p>
+
+          <h4 data-i18n-key="privacy_storage_heading">情報の保存</h4>
+          <p data-i18n-key="privacy_storage_text">
+            旅の記録とスタンプは端末内のファイルに、写真は端末内のアプリ専用の場所に、設定（かめの名前・お知らせなど）は端末内（UserDefaults）に保存されます。ホーム画面のウィジェットには、これからの旅の行き先・日にち・次の予定だけを、端末の中で渡しています。
+          </p>
+
+          <h4 data-i18n-key="privacy_location_heading">位置情報について</h4>
+          <p data-i18n-key="privacy_location_text">
+            位置情報は、地図に今いる場所を表示するときだけ、アプリを使っている間に限って使います。位置情報を記録したり、外部へ送ったりすることはありません。許可しなくても、現在地の表示のほかはそのまま使えます。
+          </p>
+
+          <h4 data-i18n-key="privacy_photos_heading">写真について</h4>
+          <p data-i18n-key="privacy_photos_text">
+            写真は、利用者が選んだものだけをアプリに取り込みます。写真ライブラリへの書き込みは、「旅の1枚」を保存するときだけ求めます。取り込んだ写真は端末の中に保存され、外部へ送られることはありません。
+          </p>
+
+          <h4 data-i18n-key="privacy_icloud_heading">iCloud について</h4>
+          <p data-i18n-key="privacy_icloud_text">
+            設定で iCloud バックアップを有効にした場合に限り、旅の記録（写真を除く）とスタンプが iCloud のキーバリューストアに保存され、同じ Apple アカウントの端末間で同期されます。この同期は Apple の iCloud 上で完結し、開発者がその内容を参照することはできません。写真と設定は同期されず、その端末にだけ残ります。
+          </p>
+
+          <h4 data-i18n-key="privacy_ads_heading">広告について</h4>
+          <p data-i18n-key="privacy_ads_text">
+            本アプリは Google AdMob を使って広告を表示します。AdMob は広告の配信と効果の測定のために、広告識別子（IDFA）、おおまかな地域、端末の種類などの情報を取得することがあります。取得される情報と使われ方は Google のプライバシーポリシーに従います。表示される「トラッキングの許可」で「許可しない」を選んだ場合、IDFA は使われず、利用者に合わせた広告は表示されません（広告そのものは表示されます）。この設定は、iPhone の「設定」→「プライバシーとセキュリティ」→「トラッキング」からいつでも変更できます。旅の記録や写真が広告に使われることはありません。
+          </p>
+
+          <h4 data-i18n-key="privacy_network_heading">外部との通信</h4>
+          <p data-i18n-key="privacy_network_text">
+            本アプリは、開発者のサーバーへ利用者の記録を送信しません。ネットワークを使うのは、地図の表示と場所の検索のための Apple のサービス（検索した言葉が Apple に送られます）、広告の配信のための Google のサービス、および利用者が iCloud バックアップを有効にした場合の Apple のサービスとの通信だけです。乗換を調べるときは、利用者が選んだ地図・乗換案内のアプリまたはサイトに、予定の場所（名前と位置）を渡して開きます。
+          </p>
+
+          <h4 data-i18n-key="privacy_share_heading">旅の予定の共有について</h4>
+          <p data-i18n-key="privacy_share_text">
+            旅の画面の共有ボタン（予定を共有）を使うと、旅の行き先・日にち・予定（写真・費用・持ち物・いっしょに行く人・ふりかえりは除く）がリンクの中に書き込まれ、利用者が選んだ方法で送られます。リンクの内容はどのサーバーにも保存されません。リンクを受け取った人は、その内容を読むことができます。
+          </p>
+
+          <h4 data-i18n-key="privacy_notifications_heading">通知について</h4>
+          <p data-i18n-key="privacy_notifications_text">
+            出発と予定のお知らせは、すべて端末内で予約されるローカル通知です。通知のためにサーバーへ情報を送ることはありません。通知を許可しなくても、ほかの機能はそのまま使えます。
+          </p>
+
+          <h4 data-i18n-key="privacy_delete_heading">データの削除</h4>
+          <p data-i18n-key="privacy_delete_text">
+            アプリの「設定」→「データをすべて削除」、またはアプリの削除で、端末内に保存された記録・写真・設定が削除されます。iCloud バックアップを使っている場合は、iOS の設定から iCloud 上のデータを削除できます。
+          </p>
+
+          <h4 data-i18n-key="privacy_children_heading">お子さまの利用について</h4>
+          <p data-i18n-key="privacy_children_text">
+            本アプリは年齢を問わず利用できます。開発者は個人情報を収集せず、アプリ内購入もありません。広告は表示されます。
+          </p>
+
+          <h4 data-i18n-key="privacy_contact_heading">お問い合わせ</h4>
+          <p>
+            <span data-i18n-key="privacy_contact_text_before">プライバシーポリシーに関するご質問は、</span
+            ><a href="#contact" data-i18n-key="privacy_contact_link">お問い合わせ</a
+            ><span data-i18n-key="privacy_contact_text_after">までご連絡ください。</span>
+          </p>
+
+          <p class="privacy-update" data-i18n-key="privacy_update">最終更新: 2026 年 11 月</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="contact_title">お問い合わせ</h2>
+        <div class="contact-content">
+          <p data-i18n-key="contact_intro">
+            アプリに関するご質問、バグ報告、機能要望などがございましたら、お気軽にお問い合わせください。
+          </p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_email_heading">📧 メール</h3>
+              <p><a href="mailto:angocat215@gmail.com">angocat215@gmail.com</a></p>
+            </div>
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_bug_heading">🐛 バグ報告</h3>
+              <p data-i18n-key="contact_bug_text">
+                予定が消えた、地図がうまく出ない、といった不具合を見つけたら、上記メールアドレスまで詳細をお送りください。
+              </p>
+            </div>
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_feature_heading">💡 機能要望</h3>
+              <p data-i18n-key="contact_feature_text">
+                旅のこんな場面で使いたい、といったご要望もお待ちしています。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <img src="images/kame/sleep.png" alt="" class="footer-kame" loading="lazy" />
+          <p data-i18n-key="footer_copyright">© 2026 旅行メモ. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

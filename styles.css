@@ -1,0 +1,660 @@
+/* ── 旅行メモ 紹介ページの配色 ─────────────────────────────────────────
+   iOS アプリのカラートークン（kawaii_travel_memo/Theme/Theme.swift）をそのまま反映。
+   paper #FFF9F3   desk #EFE6DC   card #FFFFFF   hair #EADCCF
+   line #4A3020（文字と太い線）   ink2 #8A7363   ink3 #B9A797
+   sky #B4E1E4   skySoft #E3F3F4   skyDeep #3F7E86
+   rose #E58C86   cheek #F9D2CC   gold #F3CA89   mint #9FD3C7
+   （パズルちゃんの styles.css の構成を踏襲。あちらは淡い青、こちらは紙色の地に焦げ茶の線）
+
+   文字はアプリと同じ「丸ゴシック」。アプリは system rounded なので、ここでは M PLUS Rounded 1c を読む。
+   ボタンは、アプリと同じ「水色の面に焦げ茶のふち」。
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "M PLUS Rounded 1c", "Nunito", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.85;
+  color: #4a3020;
+  background-color: #fff9f3;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  background-color: rgba(255, 249, 243, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 #eadccf;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-logo-mark {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid #eadccf;
+}
+
+.nav-logo h1 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #4a3020;
+  letter-spacing: 0.01em;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: #8a7363;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+  color: #3f7e86;
+}
+
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: #b9a797;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 2px;
+  transition: color 0.2s ease;
+}
+
+.lang-btn:hover,
+.lang-btn.active {
+  color: #3f7e86;
+}
+
+.lang-separator {
+  color: #eadccf;
+  font-size: 0.85rem;
+}
+
+/* Hero */
+.hero {
+  padding: 150px 0 90px;
+  background:
+    radial-gradient(900px 420px at 80% 10%, #e3f3f4 0%, rgba(227, 243, 244, 0) 62%),
+    radial-gradient(700px 360px at 6% 40%, #fbe6e1 0%, rgba(251, 230, 225, 0) 60%),
+    linear-gradient(#fff9f3, #f6ece1);
+}
+
+.hero-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #3f7e86;
+  background: #e3f3f4;
+  border: 1.5px solid #b4e1e4;
+  border-radius: 999px;
+  padding: 2px 14px;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: clamp(1.9rem, 4.2vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.4;
+  margin-bottom: 20px;
+  letter-spacing: 0.01em;
+}
+
+/* 語の途中で折り返らないよう、行のまとまりごとに改行させる */
+.hero-title span {
+  display: inline-block;
+}
+
+.hero-title-accent {
+  color: #3f7e86;
+}
+
+.hero-description {
+  font-size: 1.02rem;
+  color: #8a7363;
+  margin-bottom: 32px;
+  max-width: 34em;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 30px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+/* アプリの主ボタン（KawaiiButtonStyle）と同じ：水色の面に焦げ茶のふち、下にずらした影 */
+.btn-primary {
+  background: #b4e1e4;
+  color: #4a3020;
+  border: 2px solid #4a3020;
+  box-shadow: 0 4px 0 rgba(74, 48, 32, 0.18);
+}
+
+.btn-primary:hover {
+  background: #a3d8dc;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  border: 2px solid #eadccf;
+  color: #4a3020;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.btn-outline:hover {
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.app-icon-placeholder {
+  width: 232px;
+  height: 232px;
+  border-radius: 52px;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid #4a3020;
+  box-shadow: 0 18px 44px rgba(74, 48, 32, 0.18);
+  transform: rotate(-3deg);
+}
+
+.app-icon-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* アイコンの右下から、かめがのぞく */
+.hero-kame {
+  position: absolute;
+  width: 120px;
+  right: calc(50% - 180px);
+  bottom: -42px;
+  transform: rotate(6deg);
+  filter: drop-shadow(0 6px 10px rgba(74, 48, 32, 0.15));
+}
+
+/* Sections */
+.section-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.section-lead {
+  text-align: center;
+  color: #8a7363;
+  font-size: 0.96rem;
+  max-width: 46em;
+  margin: 0 auto 40px;
+  text-wrap: balance;
+}
+
+/* 見出しだけの節は、見出しの下に余白を足して本体と離す */
+.features .section-title,
+.download .section-title,
+.privacy .section-title,
+.contact .section-title {
+  margin-bottom: 48px;
+}
+
+/* カードの共通の見た目（アプリの CardBox：白い面・薄茶のふち・やわらかい影） */
+.journey-card,
+.feature-card,
+.download-info,
+.download-requirements,
+.privacy-content,
+.contact-method {
+  background: #fff;
+  border: 1.5px solid #eadccf;
+  border-radius: 18px;
+  box-shadow: 0 3px 8px rgba(74, 48, 32, 0.06);
+}
+
+/* Journey */
+.journey {
+  padding: 88px 0;
+  background-color: #fff9f3;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(268px, 1fr));
+  gap: 20px;
+}
+
+.journey-card {
+  padding: 26px 24px 28px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.journey-card:nth-child(1) { border-top: 6px solid #b4e1e4; }
+.journey-card:nth-child(2) { border-top: 6px solid #f3ca89; }
+.journey-card:nth-child(3) { border-top: 6px solid #e58c86; }
+
+.journey-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(74, 48, 32, 0.1);
+}
+
+.journey-kame {
+  width: 104px;
+  height: 104px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+.journey-step {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #8a7363;
+  background: #efe6dc;
+  border-radius: 999px;
+  padding: 1px 12px;
+  margin-bottom: 8px;
+}
+
+.journey-card h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.journey-card p:not(.journey-step) {
+  font-size: 0.9rem;
+  color: #8a7363;
+  text-align: left;
+  line-height: 1.85;
+}
+
+/* Features */
+.features {
+  padding: 88px 0;
+  background-color: #f7efe6;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(268px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 26px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(74, 48, 32, 0.1);
+}
+
+.feature-icon {
+  margin-bottom: 14px;
+}
+
+.icon-placeholder {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #e3f3f4;
+  border: 1.5px solid #b4e1e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* アイコンの丸の色を、アプリの日ごとの色のように順に変える */
+.feature-card:nth-child(4n + 2) .icon-placeholder { background: #fbe6e1; border-color: #f9d2cc; }
+.feature-card:nth-child(4n + 3) .icon-placeholder { background: #fcf0dc; border-color: #f3ca89; }
+.feature-card:nth-child(4n + 4) .icon-placeholder { background: #e5f3ef; border-color: #9fd3c7; }
+
+.feature-card h3 {
+  font-size: 1.02rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  font-size: 0.92rem;
+  color: #8a7363;
+  line-height: 1.85;
+}
+
+/* Download */
+.download {
+  padding: 88px 0;
+  background-color: #fff9f3;
+}
+
+.download-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.download-info,
+.download-requirements {
+  padding: 30px 28px;
+}
+
+.download-info h3 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.download-info p {
+  color: #8a7363;
+  font-size: 0.94rem;
+  margin-bottom: 22px;
+}
+
+.app-store-placeholder {
+  display: inline-block;
+  padding: 13px 30px;
+  border-radius: 999px;
+  background: #b4e1e4;
+  color: #4a3020;
+  border: 2px solid #4a3020;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 0 rgba(74, 48, 32, 0.18);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.app-store-placeholder:hover {
+  background: #a3d8dc;
+  transform: translateY(-1px);
+}
+
+.download-requirements h4 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.download-requirements ul {
+  list-style: none;
+}
+
+.download-requirements li {
+  color: #8a7363;
+  font-size: 0.92rem;
+  padding: 7px 0 7px 20px;
+  position: relative;
+  border-bottom: 1px solid #f4ece3;
+}
+
+.download-requirements li:last-child {
+  border-bottom: none;
+}
+
+.download-requirements li::before {
+  content: "・";
+  position: absolute;
+  left: 2px;
+  color: #e58c86;
+}
+
+/* Privacy */
+.privacy {
+  padding: 88px 0;
+  background-color: #f7efe6;
+}
+
+.privacy-content {
+  padding: 36px 34px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.privacy-content h3 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.privacy-content h4 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin: 26px 0 8px;
+  color: #4a3020;
+}
+
+.privacy-content p {
+  color: #8a7363;
+  font-size: 0.93rem;
+}
+
+.privacy-content a {
+  color: #3f7e86;
+}
+
+.privacy-update {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid #f4ece3;
+  font-size: 0.84rem !important;
+  color: #b9a797 !important;
+}
+
+/* Contact */
+.contact {
+  padding: 88px 0;
+  background-color: #fff9f3;
+}
+
+.contact-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-content > p {
+  color: #8a7363;
+  margin-bottom: 36px;
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(232px, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.contact-method {
+  padding: 24px;
+}
+
+.contact-method h3 {
+  font-size: 0.98rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.contact-method p,
+.contact-method a {
+  font-size: 0.9rem;
+  color: #8a7363;
+}
+
+.contact-method a {
+  color: #3f7e86;
+  text-decoration: none;
+}
+
+.contact-method a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer {
+  background: #f7efe6;
+  border-top: 1px solid #eadccf;
+  padding: 26px 0 30px;
+}
+
+.footer-bottom {
+  text-align: center;
+  color: #b9a797;
+  font-size: 0.84rem;
+}
+
+.footer-kame {
+  width: 64px;
+  display: block;
+  margin: 0 auto 6px;
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-container,
+  .download-content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 128px 0 72px;
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image {
+    order: -1;
+    margin-bottom: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .app-icon-placeholder {
+    width: 168px;
+    height: 168px;
+    border-radius: 38px;
+  }
+
+  .hero-kame {
+    width: 88px;
+    right: calc(50% - 130px);
+    bottom: -30px;
+  }
+
+  .privacy-content {
+    padding: 26px 20px;
+  }
+}
